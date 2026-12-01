@@ -59,11 +59,13 @@ I also wrote a book arguing the thesis. I was not, it's fair to say, hedging.
 
 Then came the afternoon that nearly ruined me, in the slow and pleasant way.
 
-The market was on a hollow rally: up big, on no news I could find. The gauge ticked up with it, reading disorder underneath the green. I sold an index put, betting on how the next day would go, and closed it the next morning for a 6.8% gain.
+The market was on a hollow rally: up big, on no news I could find. The gauge ticked up with it, reading disorder underneath the green. I sold an index put anyway and closed it the next morning, up 6.8% [Brady: on the premium collected, or on the capital at risk? Pick one].
 
 I'd cracked it. I'd seen what nobody else saw.
 
 [Brady: one or two sentences here, in your words, on what that evening actually felt like. I'm not going to fake it for you.]
+
+Here's what I didn't see. The gauge was flashing disorder, and I sold insurance against a fall. The instrument I credited hadn't even pointed the way I traded. I was right for one night, on a bet my own model argued against, and I gave the model the credit because the outcome was good. [Brady: keep this next sentence only if it's true; otherwise delete it.] There were other trades I'd tied to the gauge. I just didn't remember those as vividly.
 
 *A single historical trade, held overnight. One trade is not a track record, and selling puts carries real risk: if the market had fallen hard instead, the loss could have been many times the gain.*
 
@@ -102,7 +104,7 @@ Then I ran it, and the scorecard looked like this:
 
 Read across the rows and they tell one story. The gauge never beat the market's own number. Not on the near horizons, where the VIX is supposed to be strong, and not on the long ones, where the VIX is supposed to fade. The ranking never flipped.
 
-And that 6.8%? The rally had no justification. It reversed when the sellers showed up. I was never right about the market. I was on the right side of one trade, for one night, for reasons that had nothing to do with the instrument I credited.
+And that 6.8%? I was never right about the market. I was on the right side of one trade, for one night, for reasons that had nothing to do with the instrument I credited.
 
 ## Why the VIX wins
 
@@ -149,6 +151,8 @@ You'll see a lot of beautiful charts this year. Before you're impressed by any o
 I'd add a sixth, for anyone who's ever built something they loved: **would you publish the result if it went the other way?**
 
 I did. This is it.
+
+**P.S.** The paid tier of North de Noise does this every week: finds the incentive behind the noise, and keeps the scorecard, mine included. Founding membership is $790 a year, locked for as long as you stay, capped at 25 seats, and closes December 31. After that it's $1,250. If this is the kind of thing you'd pay to keep reading, [founding link]. If not, it stays free. That's the point of it.
 
 ---
 
