@@ -17,7 +17,7 @@ For about two years I built an instrument I called the Entropy Gauge. The thesis
 
 I pre-registered the test. I wrote down the rules, the metrics, and the bar before I ran a single number, specifically so I couldn't talk my way around the answer afterward.
 
-The VIX won. At every horizon I tested. I retired the gauge the same day.
+The VIX won. On the test I'd written down in advance, it wasn't close. I retired the gauge the same day.
 
 This is the autopsy, including the part where I was briefly a genius.
 
@@ -35,11 +35,11 @@ That's the most common sentence in finance wearing a lab coat. Every strategy lo
 
 ## The Number
 
-**0.955.**
+**0.905.**
 
-That's the p-value from the final, clean test at one of my three forecasting horizons. The other two came back at 0.690 and 0.647.
+That's the p-value from the frozen, pre-registered test. It asked one question: does adding my gauge to a standard volatility forecast make the 10-day forecast better, on data the model never saw?
 
-In plain English: the test asked whether adding my gauge to a standard volatility forecast made the forecast measurably better. A p-value that close to 1 means the forecasts with and without my gauge were statistically indistinguishable. Two years of work, and the cleanest number I produced says the model added nothing you could detect.
+A p-value that high means there was no evidence it helped. Worse, on average the forecast *with* my gauge lost slightly more than the forecast without it. Two years of work, and the frozen result says the model subtracted.
 
 What would change its meaning: a failed test is limited by its data. "No evidence it helps" is not the same as "proven useless at everything." That's true, and I'll come back to why it's also the most dangerous sentence a failed model's owner can say.
 
@@ -94,15 +94,16 @@ Then I ran it, and the scorecard looked like this:
 
 | Test | What it asked | Result |
 |---|---|---|
-| Forecast improvement, three horizons | Does adding the gauge beat the baseline out of sample? | p = 0.690, 0.647, 0.955. No detectable improvement at any horizon. |
+| Forecast improvement, 10 days (frozen, pre-registered) | Does adding the gauge beat the baseline out of sample? | One-sided p = 0.905. Average loss slightly worse with the gauge. A fail under the rule written in advance. |
+| Signal-to-noise vs. the baseline (frozen) | Single-asset and five-asset versions | −0.10 and −0.06. Slightly worse than not using it. |
+| Forecast improvement, 1, 5, and 22 days (earlier exploratory run) | Same question, older harness | Hurt at 1 and 5 days. A marginal improvement at 22 days, too small to move explained variance and never confirmed by the frozen test. |
 | Explained variance | How much more of future volatility does the gauge explain? | 0.001 or less, at every horizon. A rounding error. |
-| Signal-to-noise vs. the baseline | Single-asset and five-asset versions | −0.10 and −0.06. Slightly worse than not using it. |
-| Stress detection, 1 month | How well does it separate stress from calm? | 0.742, behind the VIX. Gap not statistically significant on a small event count. |
-| Stress detection, 3 and 6 months | Same question, longer horizons | 0.557 and 0.538, barely better than a coin flip. The VIX was significantly better. |
+| Stress detection, 1 month | How well does it separate stress from calm? | Gauge 0.742, VIX 0.825. VIX ahead; the gap isn't statistically significant on roughly 46 independent stress events. |
+| Stress detection, 3 and 6 months | Same question, longer horizons | Gauge 0.557 and 0.538, barely better than a coin flip. VIX 0.680 and 0.649, significantly better at both. |
 
-*Scores from my own pre-registered backtests. Stress-detection figures are AUC: 0.5 is a coin flip, 1.0 is perfect. All results historical and hypothetical.*
+*Scores from my own backtests, 2000–2025 data, run in 2026. Stress-detection figures are AUC: 0.5 is a coin flip, 1.0 is perfect. All results historical and hypothetical.*
 
-Read across the rows and they tell one story. The gauge never beat the market's own number. Not on the near horizons, where the VIX is supposed to be strong, and not on the long ones, where the VIX is supposed to fade. The ranking never flipped.
+Read across the rows and they tell one story. On stress detection, the VIX ranked higher at every horizon, near and far. On forecasting, the only flicker in the gauge's favor came from an exploratory run, and it didn't survive the test I'd locked in advance. That row stays in the table on purpose. Leaving it out would have made a cleaner chart and a dishonest one.
 
 And that 6.8%? I was never right about the market. I was on the right side of one trade, for one night, for reasons that had nothing to do with the instrument I credited.
 
