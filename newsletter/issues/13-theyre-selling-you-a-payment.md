@@ -2,7 +2,7 @@
 title: "They're not selling you a car — they're selling you a payment"
 issue: 13
 access: free   # bonus personal/origin issue — shareable, shows the brand's teeth
-date: TBD
+date: 2026-12-03
 ---
 
 # They're not selling you a car — they're selling you a payment
@@ -49,7 +49,7 @@ to get to work, to school, to exist. The four-square is built on exactly that
 leverage. When the buyer *needs* the thing to function in society, "what payment
 works for you?" isn't a question. It's a frisk.
 
-## Signal vs. Noise — "what monthly payment were you hoping for?" *(free)*
+## Signal vs. Noise — "what monthly payment were you hoping for?"
 
 > **The Noise:** "Let's just figure out what payment works for you and get you in
 > this car today."
@@ -63,7 +63,7 @@ fine. The payment is the wrapper. The rate and the price are the gift.
 > Treat the monthly payment as an *output* you compute yourself — never the input
 > you hand them.
 
-## The Number — 6.8% → 2.5% *(free)*
+## The Number — 6.8% → 2.5%
 
 Here's the honest math, because this newsletter checks its own stories too. This was
 a lease, and on a lease the "rate" is the **money factor** (the rate divided by 2,400).
@@ -75,7 +75,7 @@ the payment the rest of the way down, and I won't guess in print. That's the tri
 tell which one is costing you. *(Illustrative: rent charge = money factor × (cap cost + residual), assuming
 cap cost plus residual of $40,000–$50,000; rate-only effect.)*
 
-## Wall Street Word Salad of the Week — Dealership Edition *(paid)*
+## Wall Street Word Salad of the Week — Dealership Edition
 
 **This week's salad:** *"What can we do to get you into this vehicle today? Let's
 work backward from a comfortable monthly number."*
@@ -87,7 +87,7 @@ words — it makes the one number you can feel the anchor, and the two numbers t
 cost you (rate, term) the adjustable background. Same move as a fund quoting
 "income" and burying the risk. Different desk, identical sleight of hand.
 
-## What I'd Watch — the $4 lesson *(free)*
+## What I'd Watch — the $4 lesson
 
 Here's my favorite part, and it's on me, not the dealer. I called my wife with the
 win — payment down to $254. She'd set a number in her head: **under $250.** And for
@@ -107,6 +107,15 @@ agreed to play four-square.
 *(A negotiating and behavioral framework, not individualized financial advice.)*
 
 *Additional disclosures: Figures are from the author's own experience and are illustrative.*
+
+**P.S.** The four-square is the small version. The same move — anchor you on the
+number you can feel, hide the ones that cost you — shows up in fund pitches,
+insurance products and every "income" strategy sold to people with real money.
+That's what the paid desk covers every week when it opens in January. Before then,
+25 founding seats are open at $790 a year, locked for as long as you stay, closing
+December 31. After that it's $1,250.
+**[Become a founding member →](https://buy.stripe.com/eVq14nevW5fhcvI0Qjc7u08)**
+If not, the free list stays free.
 
 ---
 
