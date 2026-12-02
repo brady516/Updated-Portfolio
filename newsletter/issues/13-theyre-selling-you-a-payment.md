@@ -24,10 +24,8 @@ support nearly 7%. I want you to make your return. My counter, and it's final, i
 
 The sales manager said he'd been in the business twenty years and had never watched
 someone take the four-square apart like that. Sales managers will tell you whatever
-you want to hear, so I'll only half take it. But it helps to know what a sales
-manager actually is: the dealership's compliance department. His job is to make sure
-the rep doesn't sell the farm. Same job, different building, as the compliance desk
-at a brokerage. Which is exactly why working a little magic on one is so satisfying.
+you want to hear, so I'll only half take it. A sales manager is the dealership's
+compliance department, which is exactly why working a little magic on one is so satisfying.
 
 Here's the part that keeps me honest, though: I didn't invent that move. Years
 earlier, back when I was a food-and-beverage exec, a financial "advisor" at
@@ -43,18 +41,17 @@ people as an *edge* (the clever tactic, the "sophisticated" product, the secret
 the pros supposedly hoard) is the minimum to play, marked up and gift-wrapped. The
 real edge was never a trick. It's refusing to be the person the trick is built for.
 
-Quick aside on why this trick even exists: it's an American specialty, and not by
-accident. In most of this country a car isn't a purchase, it's a permission slip —
-to get to work, to school, to exist. The four-square is built on exactly that
-leverage. When the buyer *needs* the thing to function in society, "what payment
-works for you?" isn't a question. It's a frisk.
-
 ## Signal vs. Noise — "what monthly payment were you hoping for?"
 
 > **The Noise:** "Let's just figure out what payment works for you and get you in
 > this car today."
 
-That question is the trap, asked warmly. Anchor on the monthly payment and they
+That question is the trap, asked warmly. And it works for a reason: in most of this
+country a car isn't a purchase, it's a permission slip — to get to work, to school,
+to exist. When the buyer *needs* the thing to function in society, "what payment
+works for you?" isn't a question. It's a frisk.
+
+Anchor on the monthly payment and they
 have infinite room to hide a high rate or a long term behind a number that "feels"
 fine. The payment is the wrapper. The rate and the price are the gift.
 
