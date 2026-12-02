@@ -5,7 +5,7 @@ Companion to `special-01-i-spent-two-years-trying-to-beat-the-vix.md`.
 ## Placement
 
 - Not issue 1. Run it after two or three pundit scorecards so readers have seen the grading before they see the author graded.
-- Tease it in the welcome email / issue 1: *"I'll grade my own calls too. One of them was a two-year model that lost to the VIX at every horizon. That story's coming."*
+- Tease it in the welcome email / issue 1: *"I'll grade my own calls too. One of them was a two-year model that lost to the VIX on the test I wrote down in advance. That story's coming."*
 - Release it the same week as the WONDEROUS INSANITY episode on the same story. Free and unpaywalled: it's the trust piece and the most shareable thing in the backlog.
 
 ## Subject lines
@@ -18,7 +18,7 @@ Companion to `special-01-i-spent-two-years-trying-to-beat-the-vix.md`.
 
 **1.**
 I spent two years building a model to beat the VIX. I pre-registered the test so I couldn't wriggle out of the answer.
-The VIX won at every horizon. I retired the model the same day.
+The VIX won, and it wasn't close. I retired the model the same day.
 The full autopsy, including the night I thought I was a genius, is free this week.
 *Educational only, not investment advice. Past performance is not indicative of future results.*
 

@@ -1,8 +1,8 @@
 ---
 title: "The Manager Gets Paid First"
 issue: 14
-access: split   # free above the fold; paid deep section + word salad
-date: TBD
+access: free
+date: 2026-12-30
 ---
 
 # The Manager Gets Paid First
@@ -18,7 +18,7 @@ you find out whether they earned it.
 
 That's where my whole framework comes from: **the manager gets paid first.**
 
-## Signal vs. Noise — "but it returned 30% last year" *(free)*
+## Signal vs. Noise — "but it returned 30% last year"
 
 > **The Noise:** judge the fund by the headline return. Big number, must be good.
 
@@ -35,7 +35,7 @@ doesn't move the booth.
 > **The Signal:** start with the cost, because it's the one number you know for
 > certain before the market opens. Everything else is a forecast wearing a suit.
 
-## The Number — the quiet fifth *(free)*
+## The Number — the quiet fifth
 
 A 0.75%/yr drag *sounds* like a rounding error. That's the con. Run $500k for 30
 years: at 7% you end around **$3.81M**; lose 0.75% to fees (net 6.25%) and you end
@@ -43,11 +43,11 @@ around **$3.08M**. That "rounding error" quietly ate **~$725,000 — roughly a f
 of your ending wealth** — and not one dollar of it was contingent on the manager
 being any good. *(Illustrative; 7% nominal, fee as constant drag.)*
 
-## Wall Street Word Salad of the Week *(paid)*
+## Wall Street Word Salad of the Week
 
 **This week's salad:** *"Our actively managed strategy employs a disciplined,
 research-driven process to seek consistent, risk-adjusted outperformance across
-market cycles."*
+market cycles."* *(An illustrative composite, not a direct quote.)*
 
 **Translation:** "We cost more than an index fund."
 
@@ -57,7 +57,7 @@ result. You pay for the disciplined process whether or not it beats a fund that
 charges 0.03% to own the same companies. "Across market cycles" is the tell: it's
 quietly admitting some of those cycles, you'll pay full price to lose.
 
-## The Read — the 22-fund house of cards *(paid)*
+## The Read — the 22-fund house of cards
 
 Here's the part that got me called dangerous.
 
@@ -104,6 +104,8 @@ manager gets paid first — the only question is whether you agreed to it on pur
 *(Educational, not individualized investment advice. Fund fees, returns, and the
 figures above are illustrative; verify any specific fund's expense ratio and
 holdings yourself.)*
+
+**P.S.** Last call. Founding membership in North de Noise closes tomorrow, December 31, at midnight: $790 a year, locked for as long as you stay, capped at 25 seats. The paid desk opens in January; after that it's $1,250. **[Become a founding member →](https://buy.stripe.com/eVq14nevW5fhcvI0Qjc7u08)**
 
 ---
 

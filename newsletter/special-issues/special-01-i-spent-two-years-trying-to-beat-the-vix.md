@@ -2,7 +2,7 @@
 title: "I Spent Two Years Trying to Beat the VIX. The VIX Didn't Notice."
 issue: special-01
 access: free   # whole issue free and unpaywalled; it's the trust piece and the referral magnet
-date: TBD      # release alongside the WONDEROUS INSANITY episode on the same story
+date: 2026-12-16   # release alongside the WONDEROUS INSANITY episode on the same story
 ---
 
 # I Spent Two Years Trying to Beat the VIX. The VIX Didn't Notice.
@@ -153,7 +153,7 @@ I'd add a sixth, for anyone who's ever built something they loved: **would you p
 
 I did. This is it.
 
-**P.S.** The paid tier of North de Noise does this every week: finds the incentive behind the noise, and keeps the scorecard, mine included. Founding membership is $790 a year, locked for as long as you stay, capped at 25 seats, and closes December 31. After that it's $1,250. If this is the kind of thing you'd pay to keep reading, [founding link]. If not, it stays free. That's the point of it.
+**P.S.** The paid desk of North de Noise opens in January and does this every week: finds the incentive behind the noise, and keeps the scorecard, mine included. Founding membership is $790 a year, locked for as long as you stay, capped at 25 seats, and closes December 31. After that it's $1,250. If this is the kind of thing you'd pay to keep reading, **[become a founding member →](https://buy.stripe.com/eVq14nevW5fhcvI0Qjc7u08)** If not, it stays free. That's the point of it.
 
 ---
 
