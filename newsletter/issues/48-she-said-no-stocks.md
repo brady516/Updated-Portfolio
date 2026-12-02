@@ -1,13 +1,13 @@
 ---
 title: "She Said No Stocks. Half the Fund Disagreed."
 issue: 48
-access: split   # free above the fold; paid Read, What I'd Watch, word salad
-date: TBD
+access: free   # all issues free until the paid desk opens in January 2027
+date: 2026-12-09
 ---
 
 # She Said No Stocks. Half the Fund Disagreed.
 
-## Intro *(free)*
+## Intro
 
 A family member of mine sat with her advisor for 90 minutes. She said four things, in plain English: she needs income, she wants no fees, she wants low taxes, and she is afraid of stocks. She spends about $10,000 a year.
 
@@ -15,7 +15,7 @@ She walked out with a recommendation to put 10% of her portfolio into an activel
 
 Nothing illegal happened. That's the point of this issue. The system worked exactly as designed. It just wasn't designed around what she said.
 
-## Signal vs. Noise *(free)*
+## Signal vs. Noise
 
 > **The Noise:** "You want income? Here's an income fund. It's got 'income' right there in the name."
 
@@ -34,9 +34,9 @@ One hit, one push, two misses. In baseball, that's a decent night. In a 90-minut
 
 > **The Signal:** a recommendation should be checkable against the client's own sentences. If she can't repeat back why she owns it, it was built for the advisor's process, not for her. The glazed eyes during the P/E lecture were the tell.
 
-One honest caveat, played straight: there *is* a real argument for some stock exposure here. It's in The Read, below the line, with the math.
+One honest caveat, played straight: there *is* a real argument for some stock exposure here. It's in The Read, below, with the math.
 
-## The Number *(free)*
+## The Number
 
 **$190.** That's the annual fee, once you size the recommendation correctly. Which I didn't, at first.
 
@@ -48,17 +48,10 @@ This is where I turn the knife on myself. My first pass ran the fee on the whole
 
 What would change the meaning: if the 10% cap creeps up at later reviews, the fee and the stock exposure grow with it. In a brokerage account the ongoing cost stays at the fund's 0.38%; the one-time costs are the commission to buy the ETF and any markdown on bonds sold to fund it.
 
-**Chart:** horizontal bars in dollars per year: her spending ($10,000); the ETF fee on the 10% sleeve ($190); and Treasury-ladder income on the other $450,000 at 4.80%–5.24% (about $21,600–$23,580, drawn as a range). Sources: [fund factsheet](https://www.franklintempleton.com/forms-literature/download/36262-FF) (as of 9/30/2026); 2-year and 10-year Treasury yields from [ETF Database](https://etfdb.com/fixed-income-content-hub/treasury-yields-snapshot-october-9-2026/) (as of 10/9/2026).
 
----
+## The Read — the case for stocks, and why the math mostly sinks it
 
-**— Paywall break —**
-
-*Below the line: the honest case for putting stocks in her portfolio, why today's Treasury yields mostly take that case apart, and the questions I'd want answered in writing before anyone moves a dollar.*
-
----
-
-## The Read — the case for stocks, and why the math mostly sinks it *(paid)*
+*Figures in this section are as of mid-October 2026, when the meeting took place.*
 
 **Thesis:** for a client spending 2% of her assets a year, a Treasury ladder at today's yields covers her income need more than twice over, with no ongoing fee and no stock risk. The case for adding stocks is real in general and weak in her specific numbers.
 
@@ -116,7 +109,7 @@ The ETF charges 0.38% against the mutual fund's 0.71% for Class A, so its return
 
 ### What the rules say
 
-Under Regulation Best Interest, SEC staff guidance (April 30, 2023) says cost must always be weighed, though it isn't the only factor. Firms should consider reasonably available alternatives from the start, not as an afterthought. And documenting the reasoning matters most when a recommendation looks inconsistent with the client's stated objectives ([SEC staff bulletin](https://www.sec.gov/about/divisions-offices/division-trading-markets/broker-dealers/staff-bulletin-standards-conduct-broker-dealers-investment-advisers-care-obligations)). Keeping the bonds she owns is a reasonably available alternative.
+Under Regulation Best Interest, SEC staff guidance (April 2023) says cost must always be weighed, though it isn't the only factor. Firms should consider reasonably available alternatives from the start, not as an afterthought. And documenting the reasoning matters most when a recommendation looks inconsistent with the client's stated objectives ([SEC staff bulletin](https://www.sec.gov/about/divisions-offices/division-trading-markets/broker-dealers/staff-bulletin-standards-conduct-broker-dealers-investment-advisers-care-obligations)). Keeping the bonds she owns is a reasonably available alternative.
 
 That guidance doesn't make this recommendation improper. It does mean the advisor should be able to explain, in writing, why any stock-sensitive exposure, even 5% of her portfolio, serves a client who said she's afraid of stocks.
 
@@ -129,7 +122,7 @@ That guidance doesn't make this recommendation improper. It does mean the adviso
 
 If any of those hit, a small, deliberate, low-cost stock sleeve becomes a conversation worth having. That's the honest version of the advisor's idea: a conversation she understands, sized to what she can stomach. To be fair, a 10% sleeve is close to that size. The gap is that she didn't ask for it, and it was explained in P/E ratios.
 
-## What I'd Watch *(paid)*
+## What I'd Watch
 
 If a recommendation like this landed in front of someone I cared about, these are the answers I'd want to see in writing before anything moved. Observation, not instruction:
 
@@ -141,34 +134,15 @@ If a recommendation like this landed in front of someone I cared about, these ar
 
 And the one nobody gets paid to mention: "leave it exactly as it is" is always a valid answer.
 
-### Same meeting, macro edition
+## Wall Street Word Salad of the Week
 
-She asked about the economy. She got two claims and a recession forecast powered by a memory chip. Here's what the data says about each, as of this week.
-
-**Claim 1: people aren't working because they've exited the workforce, and anyone who wants a job can easily get one.**
-
-- **The jobs data says otherwise.** September added 29,000 jobs, and July and August were revised down by a combined 60,000. Unemployment rose to 4.2%. ([St. Louis Fed](https://www.stlouisfed.org/on-the-economy/2026/oct/flash-report-unemployment-rises-slightly-job-growth-slows-september), 10/2/2026)
-- **The exits run the other way.** Participation *rose* to 61.8%. Per the St. Louis Fed, unemployment rose mainly because fewer jobless people gave up and left the labor force than usual. They're still in, still looking.
-- **On ghost jobs, get the stat right.** In a 2024 survey of 649 hiring managers, 40% said their company had posted a fake listing in the past year, and about 3 in 10 had one live ([ResumeBuilder](https://www.resumebuilder.com/3-in-10-companies-currently-have-fake-job-posting-listed/)). That's 40% of companies, not 40% of postings. It's still damning for "just go get one."
-- **My own data point.** I've sent roughly 7,000 applications over four years. That's an anecdote, not a dataset, but it's my anecdote.
-
-The fair counterpoint: 4.2% unemployment is still low by historical standards. My view is that it's a fine economy if you own the assets and a hard one if you're looking for a paycheck. That's a view, not a statistic.
-
-**Claim 2: the firm sees a recession about two years out, around 2028, because a memory-chip maker's orders are booked two years ahead.**
-
-- **The backlog is real.** SanDisk's multiyear contracts are expected to cover over half its bits sold in fiscal 2027 and about two-thirds in fiscal 2028, with supply on allocation past 2027 ([AOL/Motley Fool](https://www.aol.com/articles/micron-says-memory-supply-much-035802000.html), 10/2/2026).
-- **I asked about Micron, and he didn't have it.** Here's the answer, and it actually helps his case. Micron says supply will be tighter in 2027 and 2028 than in 2026, with more than 75% of its 2027 output already committed ([CIO](https://www.cio.com/article/4229625/memory-squeeze-set-to-tighten-through-2028-micron-says.html), 10/1/2026).
-- **The leap is the problem.** A sold-out memory order book tells you about AI data-center spending. It doesn't tell you about the consumer, the job market, or a retiree's income. One sector's order book is not a recession forecast. It's an order book. And "booked" isn't "earned": those contracts float between a price floor and ceiling.
-
-What I'd watch instead: monthly payrolls and their revisions, and whether the memory makers' contracted share holds or starts slipping. Either can move faster than a two-year call.
-
-## Wall Street Word Salad of the Week *(paid)*
-
-**This week's salad:** *"We take a holistic, goals-based approach to your income needs."* *(Illustrative archetype — swap for a sourced, verbatim quote before publishing.)*
+**This week's salad:** *"We take a holistic, goals-based approach to your income needs."* *(An illustrative composite, not a direct quote.)*
 
 **Translation:** "We'll ask about your goals, then show you our product shelf."
 
 **What it's hiding:** "Holistic" and "goals-based" describe the conversation, not the result. A goals-based process that hears "no fees, no stocks" and returns a stock-sensitive fund with an annual fee has a goal. It just isn't yours. The test isn't whether they asked about your goals. It's whether you can read your goals back out of what they recommended. Call it the Scourge of Sameness: ninety minutes of one client's specific words go in, and out comes the shelf answer built to fit everyone, and so it fits no one in particular.
+
+**P.S.** This is the whole newsletter in one meeting: ninety minutes of one person's words in, the shelf answer out. Every week, North de Noise finds the incentive behind a pitch like this one and grades it against what actually happened. The paid desk opens in January. Until then, 25 founding seats are open at $790 a year, locked for as long as you stay, closing December 31. After that it's $1,250. **[Become a founding member →](https://buy.stripe.com/eVq14nevW5fhcvI0Qjc7u08)** If not, the free list stays free.
 
 ---
 
