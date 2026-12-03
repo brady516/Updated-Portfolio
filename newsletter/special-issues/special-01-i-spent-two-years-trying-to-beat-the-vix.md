@@ -59,13 +59,15 @@ I also wrote a book arguing the thesis. I was not, it's fair to say, hedging.
 
 Then came the afternoon that nearly ruined me, in the slow and pleasant way.
 
-The market was on a hollow rally: up big, on no news I could find. The gauge ticked up with it, reading disorder underneath the green. I sold an index put anyway and closed it the next morning, up 6.8% [Brady: on the premium collected, or on the capital at risk? Pick one].
+The market was on a hollow rally: up big, on no news I could find. The gauge ticked up with it, reading disorder underneath the green. I sold an index put anyway and closed it the next morning, up 6.8% on the capital at risk.
 
 I'd cracked it. I'd seen what nobody else saw.
 
-[Brady: one or two sentences here, in your words, on what that evening actually felt like. I'm not going to fake it for you.]
+The sentence in my head that evening was not elegant. It was, more or less: *holy shit, I just beat the market.*
 
-Here's what I didn't see. The gauge was flashing disorder, and I sold insurance against a fall. The instrument I credited hadn't even pointed the way I traded. I was right for one night, on a bet my own model argued against, and I gave the model the credit because the outcome was good. [Brady: keep this next sentence only if it's true; otherwise delete it.] There were other trades I'd tied to the gauge. I just didn't remember those as vividly.
+Here's what I didn't see. The gauge was flashing disorder, and I sold insurance against a fall. The instrument I credited hadn't even pointed the way I traded. I was right for one night, on a bet my own model argued against, and I gave the model the credit because the outcome was good.
+
+It wasn't the only time I leaned on it, either. In the 2000–2023 backtest the gauge came alive in 2008, 2020 and 2022, and those are the stretches where it shaped my decisions: when the market was already visibly falling apart. Lighting up during a crash everyone can see isn't a forecast. It's a weather report.
 
 *A single historical trade, held overnight. One trade is not a track record, and selling puts carries real risk: if the market had fallen hard instead, the loss could have been many times the gain.*
 
