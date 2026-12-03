@@ -9,6 +9,8 @@ date: TBD       # January 2027, paid desk
 
 In 1985, Neil Postman opened *Amusing Ourselves to Death* by comparing two dystopias. Orwell's ran on fear: banned books, a watched population. Huxley's ran on pleasure. Postman's summary is the line people remember: "Orwell feared that what we hate will ruin us. Huxley feared that what we love will ruin us."
 
+Postman was writing about television. He never saw a feed that doesn't end, learns what you can't look away from, and puts a trade button under the clip.
+
 Finance spent decades building the Orwell version. Minimums, accreditation rules, a $25,000 floor to day trade, gatekeepers in good suits. Most of those walls came down, and I cheered when they did.
 
 Nobody had to build the Huxley version. It assembled itself, one feature at a time, and it is very easy to love. This issue is about what it costs.
@@ -82,7 +84,7 @@ I take all four seriously. My view isn't that the products are evil. It's that t
 
 If those show up, I'll write the correction. That's the deal here.
 
-**Where this leaves the reader.** Orwell's investor was locked out. Huxley's investor is invited in, handed free confetti, and offered a parlay on halftime. The second one is harder to argue with, because the door is open and the room is fun. The only defense I know is the boring one: decide your time horizon before the app decides it for you.
+**Where this leaves the reader.** Orwell's investor was locked out. Huxley's investor is invited in, handed free confetti, and offered a parlay on halftime. The second one is harder to argue with, because the door is open and the room is fun. The only defense I know is the boring one: decide your time horizon before the feed decides it for you.
 
 ## What I'd Watch
 
